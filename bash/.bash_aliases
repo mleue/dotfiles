@@ -1,0 +1,6 @@
+alias cloud-sql-proxy-postgres-dev='~/Downloads/cloud-sql-proxy --address 0.0.0.0 --port 5432 nf-environment-dev:europe-west4:neuroflash-postgres-dev'
+alias cloud-sql-proxy-postgres-qa='~/Downloads/cloud-sql-proxy --address 0.0.0.0 --port 5432 nf-environment-qa:europe-west4:neuroflash-postgres-qa'
+alias cloud-sql-proxy-postgres-prod='~/Downloads/cloud-sql-proxy --address 0.0.0.0 --port 5432 nf-environment-prod:europe-west4:neuroflash-postgres-prod'
+alias cloud-sql-proxy-mysql-dev='~/Downloads/cloud-sql-proxy --address 0.0.0.0 --port 3307 --auto-iam-authn nf-environment-dev:europe-west4:neuroflash-mysql-dev'
+alias cloud-sql-proxy-mysql-qa='~/Downloads/cloud-sql-proxy --address 0.0.0.0 --port 3307 --auto-iam-authn nf-environment-qa:europe-west4:neuroflash-mysql-qa'
+alias cloud-sql-proxy-mysql-prod='~/Downloads/cloud-sql-proxy --address 0.0.0.0 --port 3307 --auto-iam-authn nf-environment-prod:europe-west4:neuroflash-mysql-prod'
