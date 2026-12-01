@@ -104,3 +104,5 @@ if [ -f '/home/michael/sync_workenv/Downloads/google-cloud-sdk/path.bash.inc' ];
 
 # The next line enables shell command completion for gcloud.
 if [ -f '/home/michael/sync_workenv/Downloads/google-cloud-sdk/completion.bash.inc' ]; then . '/home/michael/sync_workenv/Downloads/google-cloud-sdk/completion.bash.inc'; fi
+
+[ -f ~/.config/secrets.env ] && . ~/.config/secrets.env
