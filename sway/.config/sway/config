@@ -56,11 +56,10 @@ gaps inner 10
 ### INPUT CONFIGURATION ###
 
 # Keyboard layout configuration (Wayland-specific)
-# LAPTOP-SPECIFIC: Custom keyboard layout for German umlauts
-# WITHOUT: Default US layout only
+# Same layout as i3 (/etc/X11/xorg.conf.d/00-keyboard.conf): US with AltGr for ae oe ue ss aa euro
 input type:keyboard {
-    xkb_layout us-german-umlaut  # Custom layout for bilingual use
-    # Alternative: xkb_layout us,de with toggle key
+    xkb_layout us
+    xkb_variant de_se_fi
 }
 
 # Touchpad configuration (Wayland handles input devices)
