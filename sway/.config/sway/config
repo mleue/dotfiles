@@ -66,11 +66,16 @@ input type:keyboard {
 # LAPTOP-SPECIFIC: Touchpad gestures and behavior
 # WITHOUT: Default touchpad behavior (often less comfortable)
 input "1739:30383:DELL07E6:00_06CB:76AF_Touchpad" {
-    dwt enabled           # Disable while typing - prevents accidental touches
-    tap enabled          # Tap to click
-    natural_scroll enabled    # Mac-style scrolling direction
-    middle_emulation enabled  # Three-finger tap = middle click
-    pointer_accel 1.0        # Mouse acceleration (1.0 = significant accel)
+    # Disable while typing - prevents accidental touches
+    dwt enabled
+    # Tap to click
+    tap enabled
+    # Mac-style scrolling direction
+    natural_scroll enabled
+    # Three-finger tap = middle click
+    middle_emulation enabled
+    # Mouse acceleration (1.0 = significant accel)
+    pointer_accel 1.0
 }
 
 ### OUTPUT CONFIGURATION ###
@@ -84,7 +89,7 @@ focus output eDP-1
 # Wallpaper setting (Wayland-specific)
 # OPTIONAL: Desktop background
 # WITHOUT: Solid color background
-output * bg ~/images/arch.png fill
+output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill #000000
 
 # Multi-monitor setup (commented out - uncomment when external display connected)
 # output DP-2 pos 0 0 res 2560x1440     # External monitor on left
@@ -267,7 +272,8 @@ floating_modifier $mod normal
 # IMPORTANT: Shows workspaces, system info, tray
 # WITHOUT: No visual workspace indicator or system info
 bar {
-    swaybar_command waybar  # Delegates to waybar (configured separately)
+    # Delegates to waybar (configured separately)
+    swaybar_command waybar
 }
 
 ### INCLUDES ###
